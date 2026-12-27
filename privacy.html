@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quyền riêng tư · RedFox Studio</title>
+<link rel="icon" href="fox.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img alt="" src="fox.svg" width="37" height="36"><span><b>RedFox</b> Studio</span></a>
+  <nav aria-label="Trang chính"><a href="index.html">Giới thiệu</a><a href="privacy.html" aria-current="page">Quyền riêng tư</a><a href="terms.html">Điều khoản</a></nav>
+</div></header>
+<main class="wrap">
+<article>
+  <p class="label">RedFox Studio</p>
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="lead">RedFox Studio là ứng dụng macOS dành cho nhóm vận hành RedFox Official. Chính sách này giải thích cách nhóm xử lý dữ liệu của người kết nối kênh và người bình luận trên YouTube.</p>
+  <nav class="toc" aria-label="Nội dung chính"><a href="#du-lieu">Dữ liệu và mục đích</a><a href="#ai">Xử lý bằng AI</a><a href="#luu">Lưu trữ</a><a href="#xoa">Thu hồi và xóa</a></nav>
+  <section id="du-lieu">
+    <h2>Studio đọc và gửi những gì?</h2>
+    <p>Studio dùng các dịch vụ API của YouTube. Bạn đăng nhập và cấp quyền trên trang Google. Studio nhận mã truy cập và mã làm mới phiên để gọi API, không yêu cầu bạn nhập mật khẩu Google vào ứng dụng.</p>
+    <ul>
+      <li><strong>Kênh và video.</strong> Studio dùng tên và mã kênh để xác nhận nơi đăng. Danh sách video có thể bao gồm cả video riêng tư và hẹn giờ. Tiêu đề, mã video, ảnh thu nhỏ, trạng thái, lịch phát và danh sách phát giúp bạn quản lý thư viện.</li>
+      <li><strong>Báo cáo.</strong> Ứng dụng đọc lượt xem, lượt thích, số người đăng ký và bình luận. Khi bạn cấp quyền Analytics, Studio đọc thời gian xem, tỷ lệ xem, mức giữ chân từng đoạn, lượt hiển thị và tỷ lệ nhấp ảnh thu nhỏ. Studio có thể đăng ký báo cáo hằng ngày với YouTube Reporting API hoặc đọc tệp ZIP bạn chọn.</li>
+      <li><strong>Bình luận.</strong> Studio đọc tên hiển thị, nội dung, thời gian đăng, mã bình luận, chuỗi phản hồi và liên kết video để phát hiện bình luận mới và hiển thị tình trạng trả lời.</li>
+      <li><strong>Thao tác trên kênh.</strong> Khi bạn xác nhận, Studio gửi cho YouTube video, thông tin mô tả, ảnh thu nhỏ, phụ đề, lựa chọn danh sách phát, lịch đăng hoặc câu trả lời tương ứng. Một câu trả lời đã đăng có thể hiển thị công khai dưới tên kênh.</li>
+    </ul>
+  </section>
+  <section id="ai">
+    <h2>Khi nào dữ liệu được chuyển cho Codex?</h2>
+    <p>Nếu bạn yêu cầu tạo nháp hoặc bật lịch tạo nháp, Studio gửi tiêu đề video, bình luận cần trả lời và bình luận gốc nếu có đến Codex của OpenAI. Codex phân tích ngôn ngữ, ý định và sắc thái, rồi đề xuất câu trả lời và bản dịch. Studio lọc một số đường dẫn, địa chỉ email, số điện thoại và tên tài khoản trong văn bản trước khi tạo nháp. Bộ lọc có thể bỏ sót thông tin cá nhân.</p>
+    <p>Khi bạn bật báo cáo qua Codex, các số liệu kênh, tên video và thông tin bình luận mới có thể xuất hiện trong cuộc trò chuyện, gồm tên hiển thị, nội dung và liên kết. Báo cáo này được xử lý riêng với bước lọc văn bản để soạn nháp. Người có quyền xem cuộc trò chuyện có thể đọc báo cáo.</p>
+    <p>Bạn có thể tự viết câu trả lời, tắt lịch trong Codex và không dùng tính năng AI. Mỗi phản hồi đều cần người vận hành duyệt trước khi gửi. Dữ liệu trong Codex được xử lý theo cài đặt tài khoản và <a href="https://openai.com/policies/privacy-policy/">chính sách quyền riêng tư của OpenAI</a>.</p>
+  </section>
+  <section id="luu">
+    <h2>Dữ liệu nằm ở đâu và trong bao lâu?</h2>
+    <p>Máy Mac lưu phiên đăng nhập, mã kênh, biên nhận tải lên, dự án, báo cáo, hộp thư và bản nháp. Ảnh thu nhỏ công khai có thể tải trực tiếp từ máy chủ YouTube. Google nhận yêu cầu khi ứng dụng đồng bộ dữ liệu. Trang giới thiệu này không cài cookie theo dõi hay mã phân tích truy cập.</p>
+    <p>Studio hiển thị lịch sử và bản nháp trong 30 ngày. Ứng dụng dọn các mốc cũ khi cập nhật và lọc nháp cũ khi đọc hoặc ghi. Nếu đồng bộ gián đoạn, báo cáo và hộp thư gần nhất có thể còn trên máy. Tệp dự án, biên nhận, bản sao lưu, tệp ZIP bạn tải và lịch sử cuộc trò chuyện có vòng đời riêng. Hạn chế quyền truy cập máy và không gửi tệp đăng nhập cho người khác.</p>
+  </section>
+  <section id="xoa">
+    <h2>Ngừng truy cập và yêu cầu xóa</h2>
+    <ol>
+      <li>Tắt tác vụ báo cáo và tạo nháp trong Codex. Trong Studio, chọn <strong>Cài đặt → YouTube → Ngắt kết nối</strong> để xóa phiên trên máy. Thao tác này giữ lại mã kênh, biên nhận và dữ liệu đã tải.</li>
+      <li>Để thu hồi quyền tại Google, mở <a href="https://security.google.com/settings/security/permissions">phần quản lý quyền của Tài khoản Google</a>, chọn RedFox Studio và xóa quyền truy cập.</li>
+      <li>Để xóa báo cáo, hộp thư và bản nháp cục bộ, dừng đồng bộ rồi xóa các tệp theo mã kênh trong thư mục <code>insights</code> thuộc thư mục dữ liệu Studio. Quản lý riêng tệp đã tải, dự án, bản sao lưu và cuộc trò chuyện Codex. Việc xóa trên máy không xóa nội dung trên YouTube. Hãy dùng YouTube để quản lý nội dung đã đăng.</li>
+    </ol>
+    <p>Người xem và người quản lý kênh có thể gửi yêu cầu truy cập, sửa hoặc xóa dữ liệu cho <a href="mailto:tienbm0x1@gmail.com">tienbm0x1@gmail.com</a>. Hãy ghi đường dẫn bình luận hoặc mã video để nhóm tìm đúng dữ liệu. Không gửi mật khẩu, mã đăng nhập hay tệp xác thực.</p>
+  </section>
+  <section><h2>Chính sách liên quan</h2>
+    <p>Việc sử dụng và chuyển dữ liệu nhận từ các API của Google phải tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu người dùng của Dịch vụ API Google</a>, gồm các yêu cầu về sử dụng hạn chế (Limited Use). Xem thêm <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> và <a href="https://www.youtube.com/t/terms">Điều khoản dịch vụ YouTube</a>.</p>
+  </section>
+</article>
+</main>
+<footer><div class="wrap"><b>RedFox Studio</b><a href="privacy.html">Quyền riêng tư</a><a href="terms.html">Điều khoản</a><a href="mailto:tienbm0x1@gmail.com">tienbm0x1@gmail.com</a></div></footer>
+</body>
+</html>
